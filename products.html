@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Produits - TechStore</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav-container">
+            <div class="nav-content">
+                <a href="index.html" class="logo">
+                    <svg class="logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <path d="M16 10a4 4 0 0 1-8 0"></path>
+                    </svg>
+                    <span class="logo-text">TechStore</span>
+                </a>
+
+                <ul class="nav-menu desktop-menu">
+                    <li><a href="index.html" class="nav-link">Accueil</a></li>
+                    <li><a href="products.html" class="nav-link active">Produits</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+
+                <!-- Added cart icon with counter badge -->
+                <div style="display: flex; align-items: center; gap: 1rem;">
+                    <div class="cart-icon-wrapper">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width: 24px; height: 24px; color: var(--foreground);">
+                            <circle cx="9" cy="21" r="1"></circle>
+                            <circle cx="20" cy="21" r="1"></circle>
+                            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                        </svg>
+                        <span class="cart-count">0</span>
+                    </div>
+                    <button id="darkModeToggle" class="btn-dark-mode">🌙</button>
+                </div>
+            </div>
+
+            <div class="mobile-menu">
+                <a href="index.html" class="mobile-link">Accueil</a>
+                <a href="products.html" class="mobile-link active">Produits</a>
+                <a href="contact.html" class="mobile-link">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main-content">
+        <div class="container">
+            <h1 class="page-title">Notre catalogue</h1>
+
+            <!-- Search and filter section -->
+            <div class="filters-section">
+                <!-- Search bar -->
+                <div class="search-wrapper">
+                    <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <path d="m21 21-4.35-4.35"></path>
+                    </svg>
+                    <input 
+                        type="text" 
+                        id="searchInput" 
+                        class="search-input" 
+                        placeholder="Rechercher un produit..."
+                    >
+                </div>
+
+                <!-- Category filters -->
+                <div class="category-filters" id="categoryFilters">
+                    <!-- Filters will be loaded by JavaScript -->
+                </div>
+            </div>
+
+            <!-- Products grid -->
+            <div class="products-grid" id="productsGrid">
+                <!-- Products will be loaded by JavaScript -->
+            </div>
+
+            <!-- Product count -->
+            <p class="product-count" id="productCount"></p>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-column">
+                    <h3 class="footer-title">TechStore</h3>
+                    <p class="footer-text">
+                        Votre boutique de confiance pour les meilleurs produits technologiques
+                    </p>
+                </div>
+                <div class="footer-column">
+                    <h3 class="footer-title">Navigation</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="products.html">Produits</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3 class="footer-title">Contact</h3>
+                    <p class="footer-text">Email: contact@techstore.fr</p>
+                    <p class="footer-text">Tel: +33 1 23 45 67 89</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 TechStore - Projet académique de développement web</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
